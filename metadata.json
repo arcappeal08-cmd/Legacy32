@@ -1,0 +1,6 @@
+{
+  "name": "Mosaico BLE — Rover Controller",
+  "description": "Single-screen Web Bluetooth rover controller and real-time sensor telemetry console with customizable modular gauges and tablet touch ergonomics.",
+  "requestFramePermissions": ["bluetooth"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,23 @@
+{
+  "appId": "com.mosaico.ble.rovercontroller",
+  "productName": "Mosaico BLE",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "dist/**/*",
+    "electron/**/*",
+    "package.json"
+  ],
+  "mac": {
+    "category": "public.app-category.utilities",
+    "target": ["dmg", "zip"]
+  },
+  "win": {
+    "target": ["nsis", "portable"]
+  },
+  "linux": {
+    "category": "Utility",
+    "target": ["AppImage", "deb"]
+  }
+}
